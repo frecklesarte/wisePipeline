@@ -1,0 +1,204 @@
+Package: vcpkg-cmake-config
+Version: 2026-07-21
+Architecture: x64-linux
+Multi-Arch: same
+Abi: 797470f6cd904524b84e6a97f5969578485c7dd24fce0330699cea17065d985c
+Status: install ok installed
+
+Package: vcpkg-cmake
+Version: 2026-11-09
+Architecture: x64-linux
+Multi-Arch: same
+Abi: e337dd7f78505c61fcc9cfac3455f7987a67070126ae771c81c8758ede3bbe41
+Status: install ok installed
+
+Package: zstd
+Version: 1.6.0
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-linux
+Multi-Arch: same
+Abi: e4641edf0f28870b1bb547d4ddb0c007586d2565366b736d607cd2a6f338f89f
+Description: Zstandard - Fast real-time compression algorithm
+Status: install ok installed
+
+Package: sqlite3
+Version: 3.54.1
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-linux
+Multi-Arch: same
+Abi: a2b50024e72be508c40b8e425f59515bce2e36a60b81810d09ede75af9d65c49
+Description: SQLite is a software library that implements a self-contained, serverless, zero-configuration, transactional SQL database engine.
+Default-Features: json1
+Status: install ok installed
+
+Package: sqlite3
+Feature: json1
+Architecture: x64-linux
+Multi-Arch: same
+Description: Enable JSON functionality for sqlite3
+Status: install ok installed
+
+Package: vcpkg-cmake-get-vars
+Version: 2025-05-29
+Depends: vcpkg-cmake
+Architecture: x64-linux
+Multi-Arch: same
+Abi: 32523f177aede80f5781ce94672f79a46daf264815efee3cdc306d51e8a5985a
+Status: install ok installed
+
+Package: openssl
+Version: 3.5.10
+Depends: vcpkg-cmake, vcpkg-cmake-config, vcpkg-cmake-get-vars
+Architecture: x64-linux
+Multi-Arch: same
+Abi: 0c79d5d47c5d4461db205ea1fa8fc5ddc330dff39555707dc647b3be6abcfbb2
+Description: OpenSSL is an open source project that provides a robust, commercial-grade, and full-featured toolkit for the Transport Layer Security (TLS) and Secure Sockets Layer (SSL) protocols. It is also a general-purpose cryptography library.
+Status: install ok installed
+
+Package: vcpkg-make
+Version: 2026-07-09
+Port-Version: 2
+Depends: vcpkg-cmake-get-vars
+Architecture: x64-linux
+Multi-Arch: same
+Abi: 7634989bb24e09822318173366ca0f9c68da94a072bc766b48c4b5c9b1c8f50f
+Status: install ok installed
+
+Package: mpdecimal
+Version: 4.0.1
+Depends: vcpkg-make
+Architecture: x64-linux
+Multi-Arch: same
+Abi: 70510772b5f4098f9d254ebb528a1ba23c9a24f20c6404fca0c5002216f877fa
+Description: Correctly rounded arbitrary precision decimal floating point arithmetic (libmpdec)
+Status: install ok installed
+
+Package: liblzma
+Version: 5.8.5
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-linux
+Multi-Arch: same
+Abi: 6b2c0ffcd15c0f35cdcf8519a63ed83a8e40528499320050a54f4f94ab2f6aca
+Description: Compression library with an API similar to that of zlib.
+Status: install ok installed
+
+Package: libffi
+Version: 3.8.2
+Depends: vcpkg-cmake-get-vars, vcpkg-make
+Architecture: x64-linux
+Multi-Arch: same
+Abi: e1dd408ebb400a148640fe7c3dc1b24417ca7004758adb91317d7c36f76d35a1
+Description: Portable, high level programming interface to various calling conventions
+Status: install ok installed
+
+Package: libb2
+Version: 0.98.1
+Port-Version: 7
+Depends: vcpkg-make
+Architecture: x64-linux
+Multi-Arch: same
+Abi: db39441bf0c90ad4dd47bd60d659622fc06c8d68ce040c912186248fc1e9948f
+Description: C library providing BLAKE2b, BLAKE2s, BLAKE2bp, BLAKE2sp
+Status: install ok installed
+
+Package: expat
+Version: 2.11.0
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-linux
+Multi-Arch: same
+Abi: e6ab1abaf6faafbadcc11ff7a45c31ffda0fdb78b2a47ecfdd2b8ed9dba85eaa
+Description: XML parser library written in C
+Status: install ok installed
+
+Package: bzip2
+Version: 1.0.8
+Port-Version: 6
+Depends: vcpkg-cmake
+Architecture: x64-linux
+Multi-Arch: same
+Abi: 296f29be0e9977602199d2b720625817e5f46e7eea571c0ff7e06b1770154dad
+Description: bzip2 is a freely available, patent free, high-quality data compressor. It typically compresses files to within 10% to 15% of the best available techniques (the PPM family of statistical compressors), whilst being around twice as fast at compression and six times faster at decompression.
+Default-Features: tool
+Status: install ok installed
+
+Package: bzip2
+Feature: tool
+Architecture: x64-linux
+Multi-Arch: same
+Description: Builds bzip2 executable
+Status: install ok installed
+
+Package: zlib
+Version: 1.4
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-linux
+Multi-Arch: same
+Abi: 7f683cdd6012eb5702b93b8d71e98e100e15274877f59497474e79819e8319dc
+Description: A compression library
+Status: install ok installed
+
+Package: vcpkg-get-python
+Version: 2025-02-09
+Architecture: x64-linux
+Multi-Arch: same
+Abi: 83e83d5cff2c8f01b67977cdd26b882c215b359122cad30d733eebbd038b6e36
+Status: install ok installed
+
+Package: libuuid
+Version: 1.0.3
+Port-Version: 17
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-linux
+Multi-Arch: same
+Abi: 04363c3b0b055a0c127b8a103ed335ca833c9d69e739f18a4c8f0ba7a9cbb186
+Description: Universally unique id library
+Status: install ok installed
+
+Package: libiconv
+Version: 1.19
+Port-Version: 1
+Depends: vcpkg-make
+Architecture: x64-linux
+Multi-Arch: same
+Abi: 373088a871c5d56733b7ecc51428ae66af1a1ae39d764c41a1c244b6bf133405
+Description: iconv() text conversion.
+    This port installs GNU libiconv if the system C runtime doesn't provide a suitable iconv() implementation.
+Status: install ok installed
+
+Package: gettext-libintl
+Version: 0.22.5
+Port-Version: 4
+Depends: vcpkg-make
+Architecture: x64-linux
+Multi-Arch: same
+Abi: 7e796bba349268826480cab3188862afa0652bf1bcfe5512fae0f35abf87427c
+Description: The libintl C library from GNU gettext-runtime.
+Status: install ok installed
+
+Package: python3
+Version: 3.14.10
+Depends: gettext-libintl, libiconv, libuuid, vcpkg-get-python, vcpkg-make, zlib
+Architecture: x64-linux
+Multi-Arch: same
+Abi: 75bcce7a5d80479daf696523932777c3328a6a143e92326e1ff7c347ffa636c0
+Description: The Python programming language
+Default-Features: extensions
+Status: install ok installed
+
+Package: python3
+Feature: extensions
+Depends: bzip2, expat, libb2, libffi, liblzma, mpdecimal, openssl, sqlite3, zstd
+Architecture: x64-linux
+Multi-Arch: same
+Description: Allow the build and usage of python extensions. On windows this requires python to be a dynamic library!
+Status: install ok installed
+
+Package: pybind11
+Version: 3.1.0
+Depends: python3, vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-linux
+Multi-Arch: same
+Abi: b2062023e16b1facb3e38b7fe38c2be55d9a78ce8721a8216b76d695bf4182d4
+Description: pybind11 is a lightweight header-only library that exposes C++ types in Python and vice versa, mainly to create Python bindings of existing C++ code
+Status: install ok installed
+
