@@ -1,4 +1,5 @@
 # Vim swap, backup, and undo files
+.vim
 [._]*.sw?
 *.sw?
 *.swo

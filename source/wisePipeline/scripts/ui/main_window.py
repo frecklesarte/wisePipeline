@@ -1,34 +1,42 @@
 # License
 # Copyright
 
+from __future__ import annotations
+
 import sys
+import random
+
+from PySide6.QtWidgets import QApplication, QLabel, QPushButton, QVBoxLayout, QWidget
+from PySide6.QtCore import Qt, Slot
 
 
-from PySide6.QtCore import QSize
-from PySide6.QtWidgets import QApplication, QMainWindow, QPushButton
-
-
-# Subclass QMainWindow to customize main window
-class MainWindow(QMainWindow):
+class MyWidget(QWidget):
     def __init__(self):
         super().__init__()
-        
-        # Set variables for the application, Title, Size, foo..
-        self.setWindowTitle("wisePipeline")       
-        self.resize(QSize(800, 600))
-	
-    def buttonTest(self):
 
-        # Set the control widgets for the Application
-        button = QPushButton("Press Me!")
-        button.clicked.connect(self.buttonTest)
-        self.setCentralWidget(button)
+        self.hello = ["Hallo Welt", "Hei maailma", "Hola Mundo", "Привет мир"]
+
+        self.button = QPushButton("Click me!")
+        self.text = QLabel("Hello World")
+        self.text.setAlignment(Qt.AlignCenter)
+
+        self.layout = QVBoxLayout()
+        self.layout.addWidget(self.text)
+        self.layout.addWidget(self.button)
+        self.setLayout(self.layout)
+
+        self.button.clicked.connect(self.magic)
+
+    @Slot()
+    def magic(self):
+        self.text.setText(random.choice(self.hello))
 
 
-def run():
+if __name__ == "__main__":
     app = QApplication(sys.argv)
-    window = MainWindow()
-    window.show()
-    return app.exec()
 
-run()
+    widget = MyWidget()
+    widget.resize(800, 600)
+    widget.show()
+
+    sys.exit(app.exec())
