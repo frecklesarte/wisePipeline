@@ -1,7 +1,7 @@
-#include "../core/python/py_core.hh"
+#include "../core/services/directory_generation/validate_user_directory.h"
+#include "../core/python/py_core.h"
 #include <pybind11/embed.h>
 #include <cstdio>
-#include "../../wisePipeline/core/services/directory_generation/validate_user_directory.hh"
 
 
 int main()
@@ -11,4 +11,6 @@ int main()
 
     std::puts("Main is initialized");
     py_core();
+
+    return 0;
 }

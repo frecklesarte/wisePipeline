@@ -7,6 +7,7 @@ This is the free software, and you are welcome to redistribute it under certain 
 type `show c' for details.
 **/
 
+#include "production.h"
 #include <cassert>
 #include <filesystem>
 #include <iostream>
